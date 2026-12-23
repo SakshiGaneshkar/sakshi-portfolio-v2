@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sakshi Ganeshkar — Software Developer Portfolio</title>
+<meta name="description" content="Sakshi Ganeshkar — Full-stack developer and ENTC engineering student. Java, Spring Boot, React and Node.js. Event-driven and role-based applications with secure REST APIs." />
+<meta name="theme-color" content="#0F0B1A" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Sakshi Ganeshkar — Software Developer Portfolio" />
+<meta property="og:description" content="ENTC engineer building full-stack software. Explore projects, journey, and credentials." />
+<meta property="og:type" content="website" />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%238A93F5%22>&#9670;</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script>
+  document.documentElement.setAttribute('data-theme', 'dark');
+</script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- signal trace: runs the full page height, the signature element -->
+<svg class="signal-trace" width="3" viewBox="0 0 3 100" preserveAspectRatio="none" aria-hidden="true">
+  <line x1="1.5" y1="0" x2="1.5" y2="100" />
+</svg>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Primary">
+    <a href="#top" class="nav-mark">SG<span class="nav-mark-dot">●</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#profile" data-nav="profile"><span class="nav-num">01</span>PROFILE</a></li>
+      <li><a href="#story" data-nav="story"><span class="nav-num">02</span>ABOUT</a></li>
+      <li><a href="#engineering" data-nav="engineering"><span class="nav-num">03</span>SKILLS</a></li>
+      <li><a href="#builds" data-nav="builds"><span class="nav-num">04</span>PROJECTS</a></li>
+      <li><a href="#journey" data-nav="journey"><span class="nav-num">05</span>JOURNEY</a></li>
+      <li><a href="#credentials" data-nav="credentials"><span class="nav-num">06</span>CREDENTIALS</a></li>
+      <li><a href="#connect" data-nav="connect"><span class="nav-num">07</span>CONNECT</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cmd-trigger" id="cmdTrigger" aria-label="Open command palette">
+        <span>Search</span><kbd>⌘K</kbd>
+      </button>
+      <a class="btn btn-ghost" href="assets/resume/Sakshi_Ganeshkar_Resume.pdf?v=3" download>Resume</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ===================== 01 HERO / PROFILE ===================== -->
+<section class="section hero" id="profile">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>SOLAPUR, MAHARASHTRA — AVAILABLE FOR OPPORTUNITIES</p>
+      <h1 class="hero-title">Sakshi<br/>Ganeshkar</h1>
+      <p class="hero-path">
+        <span>ENTC ENGINEER</span>
+        <svg class="path-arrow" width="22" height="12" viewBox="0 0 22 12" fill="none"><path d="M1 6H21M21 6L16 1M21 6L16 11" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="accent-text">SOFTWARE DEVELOPER</span>
+      </p>
+      <p class="status-chip"><span class="eyebrow-dot"></span>BUILDING, LEARNING &amp; GROWING</p>
+      <p class="hero-desc">Full-stack developer with hands-on project experience in Java, Spring Boot, React.js and Node.js. I build event-driven and role-based applications with secure REST APIs, JWT authentication and automated testing. Seeking a Software Engineer role and eager to learn new technologies.</p>
+
+      <div class="hero-stack" aria-label="Core technologies">
+        <span>Java</span><span>Spring Boot</span><span>Kafka</span><span>TypeScript</span><span>React</span><span>Angular</span><span>Node.js</span><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#builds" class="btn btn-primary">Explore My Work</a>
+        <a href="assets/resume/Sakshi_Ganeshkar_Resume.pdf?v=3" target="_blank" rel="noopener" class="btn btn-secondary">View Resume</a>
+      </div>
+      <div class="hero-links">
+        <a href="https://github.com/SakshiGaneshkar" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/sakshi-ganeshkar-267024301" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn ↗</a>
+        <button class="link-btn" id="copyEmailHero" data-email="sakshiganeshkar21@gmail.com">Email ↗</button>
+      </div>
+    </div>
+
+    <div class="hero-portrait">
+      <div class="portrait-frame">
+        <div class="portrait-corner tl"></div>
+        <div class="portrait-corner tr"></div>
+        <div class="portrait-corner bl"></div>
+        <div class="portrait-corner br"></div>
+        <img src="assets/img/profile.jpg" alt="Portrait of Sakshi Ganeshkar" loading="eager" />
+        <div class="portrait-meta">
+          <span><i></i>SIGNAL: ACTIVE</span>
+          <span>ROLE: FULL-STACK DEV</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ===================== 02 ABOUT ===================== -->
+<section class="section" id="story">
+  <div class="wrap">
+    <p class="section-eyebrow"><span class="nav-num">02</span>ABOUT</p>
+    <h2 class="section-title">A software engineer with an engineering foundation.</h2>
+    <p class="section-sub">Final-year B.Tech student, Electronics &amp; Telecommunication Engineering.</p>
+
+    <div class="story-grid">
+      <div class="story-text">
+        <p>My degree is in Electronics &amp; Telecommunication Engineering, where I built a foundation in analytical thinking, systems-level reasoning, and structured problem-solving. Alongside my coursework, I developed a strong interest in software development and began building that skill set independently.</p>
+        <p>That interest turned into a deliberate, self-directed path: frontend development with HTML, CSS, React, and Angular; backend development with Node.js and Express; REST API design; and authentication and authorization, since a real application needs to know who is using it and what they are permitted to do.</p>
+        <p>I've applied Java and Spring Boot in SentinelCore, an event-driven incident response platform built with Kafka, PostgreSQL and Redis. I'm seeking a Software Engineer role where I can apply these skills and keep learning new technologies.</p>
+        <p>I see my engineering background as an asset rather than something to move away from — it is the reason I approach software with discipline, and debug and reason about systems methodically.</p>
+      </div>
+
+      <div class="story-side">
+        <ul class="progress-steps" aria-label="Career progression">
+          <li><span class="step-check">✓</span><span class="step-label">ENTC Engineering</span></li>
+          <li><span class="step-check">✓</span><span class="step-label">Self-Directed Learning</span></li>
+          <li><span class="step-check">✓</span><span class="step-label">Frontend Development</span></li>
+          <li><span class="step-check">✓</span><span class="step-label">Backend Development</span></li>
+          <li><span class="step-check">✓</span><span class="step-label">Databases &amp; APIs</span></li>
+          <li><span class="step-check">✓</span><span class="step-label">Full-Stack Applications</span></li>
+          <li><span class="step-check">✓</span><span class="step-label">Testing &amp; Deployment</span></li>
+        </ul>
+
+        <div class="current-status-card">
+          <span class="status-badge"><span class="status-pulse"></span>NOW</span>
+          <h4>Seeking a Software Engineer / Full-Stack Developer role</h4>
+          <div class="tag-row">
+            <span>Java &amp; Spring Boot</span>
+            <span>React &amp; Node.js</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="why-hire">
+      <h3>Why Hire Me</h3>
+      <div class="why-grid">
+        <div class="why-item"><span class="why-num">01</span>I build complete applications end-to-end, not isolated UI demos.</div>
+        <div class="why-item"><span class="why-num">02</span>I work comfortably across frontend, backend, APIs, and databases.</div>
+        <div class="why-item"><span class="why-num">03</span>I have hands-on experience with authentication, authorization, and secure sessions.</div>
+        <div class="why-item"><span class="why-num">04</span>My engineering background gives me a systematic, methodical approach to debugging.</div>
+        <div class="why-item"><span class="why-num">05</span>I work with Java and Spring Boot alongside my JavaScript stack, including event-driven pipelines with Apache Kafka.</div>
+        <div class="why-item"><span class="why-num">06</span>My work is verifiable — real GitHub repositories and real certifications, not claims.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 03 ENGINEERING / SKILLS ===================== -->
+<section class="section" id="engineering">
+  <div class="wrap">
+    <p class="section-eyebrow"><span class="nav-num">03</span>SKILLS</p>
+    <h2 class="section-title">What I build with.</h2>
+    <p class="section-sub">Click a skill to see where it's actually used.</p>
+
+    <div class="skills-panel">
+      <div class="skills-groups" id="skillsGroups">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="java">Java</button>
+            <button class="skill-tag" data-skill="javascript">JavaScript</button>
+            <button class="skill-tag" data-skill="typescript">TypeScript</button>
+            <button class="skill-tag" data-skill="sql">SQL</button>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Backend</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="springboot">Spring Boot</button>
+            <button class="skill-tag" data-skill="springsecurity">Spring Security</button>
+            <button class="skill-tag" data-skill="jpa">Spring Data JPA</button>
+            <button class="skill-tag" data-skill="nodejs">Node.js</button>
+            <button class="skill-tag" data-skill="express">Express.js</button>
+            <button class="skill-tag" data-skill="restapi">REST APIs</button>
+            <button class="skill-tag" data-skill="jwt">JWT Auth</button>
+            <button class="skill-tag" data-skill="kafka">Apache Kafka</button>
+            <button class="skill-tag" data-skill="socketio">Socket.IO</button>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Frontend</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="react">React.js</button>
+            <button class="skill-tag" data-skill="angular">Angular</button>
+            <button class="skill-tag" data-skill="html">HTML</button>
+            <button class="skill-tag" data-skill="css">CSS</button>
+            <button class="skill-tag" data-skill="tailwind">Tailwind CSS</button>
+            <button class="skill-tag" data-skill="bootstrap">Bootstrap</button>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Databases</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="postgresql">PostgreSQL</button>
+            <button class="skill-tag" data-skill="mysql">MySQL</button>
+            <button class="skill-tag" data-skill="mongodb">MongoDB</button>
+            <button class="skill-tag" data-skill="redis">Redis</button>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>DevOps &amp; Cloud</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="docker">Docker</button>
+            <button class="skill-tag" data-skill="actions">GitHub Actions (CI/CD)</button>
+            <button class="skill-tag" data-skill="aws">AWS (Cloud Foundations)</button>
+            <button class="skill-tag" data-skill="vercel">Vercel</button>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Testing &amp; Tools</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="junit">JUnit</button>
+            <button class="skill-tag" data-skill="testcontainers">Testcontainers</button>
+            <button class="skill-tag" data-skill="vitest">Vitest</button>
+            <button class="skill-tag" data-skill="postman">Postman</button>
+            <button class="skill-tag" data-skill="swagger">Swagger/OpenAPI</button>
+            <button class="skill-tag" data-skill="git">Git</button>
+            <button class="skill-tag" data-skill="github">GitHub</button>
+            <button class="skill-tag" data-skill="maven">Maven</button>
+            <button class="skill-tag" data-skill="vscode">VS Code</button>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>CS Fundamentals</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="oop">OOP</button>
+            <button class="skill-tag" data-skill="networks">Computer Networks</button>
+            <button class="skill-tag" data-skill="authn">Authentication</button>
+            <button class="skill-tag" data-skill="authz">Authorization (RBAC)</button>
+            <button class="skill-tag" data-skill="eda">Event-Driven Architecture</button>
+            <button class="skill-tag" data-skill="debugging">Debugging</button>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Soft Skills</h4>
+          <div class="skill-tags">
+            <button class="skill-tag" data-skill="presentation">Presentation</button>
+            <button class="skill-tag" data-skill="teamwork">Team Collaboration</button>
+            <button class="skill-tag" data-skill="timemgmt">Time Management</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-readout" id="skillsReadout">
+        <p class="readout-placeholder">Select a skill to see the projects it powers →</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 04 BUILDS / PROJECTS ===================== -->
+<section class="section" id="builds">
+  <div class="wrap">
+    <p class="section-eyebrow"><span class="nav-num">04</span>PROJECTS</p>
+    <h2 class="section-title">Flagship projects.</h2>
+    <p class="section-sub">Multi-role, production-style applications — architected end-to-end.</p>
+
+    <!-- FLAGSHIP 01 -->
+    <article class="flagship" id="proj-sentinel">
+      <div class="flagship-head">
+        <div>
+          <span class="flagship-tag">FLAGSHIP 01</span>
+          <h3>SentinelCore</h3>
+          <p class="flagship-sub">Threat Detection &amp; Incident Response Platform</p>
+        </div>
+        <div class="flagship-links">
+          <a href="https://github.com/SakshiGaneshkar/SentinelCore" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">View Source ↗</a>
+        </div>
+      </div>
+
+      <div class="flagship-stack">
+        <span>Java 21</span><span>Spring Boot</span><span>Spring Security</span><span>PostgreSQL</span><span>Apache Kafka</span><span>Redis</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Docker</span>
+      </div>
+
+      <div class="flagship-body">
+        <div class="flagship-col">
+          <h5>Problem</h5>
+          <p>Security teams face many separate events. Related alerts look unconnected and risk scores are hard to explain.</p>
+          <h5>Approach</h5>
+          <p>An event-driven pipeline (Kafka, 3 stages, dead-letter handling) that turns simulated security events into correlated, risk-scored incidents with live updates.</p>
+        </div>
+        <div class="flagship-col">
+          <h5>Security</h5>
+          <p>JWT authentication, 3-role access control (Security Analyst, Security Manager, Admin), Redis rate limiting and audit logs.</p>
+          <h5>Testing &amp; Operations</h5>
+          <p>170+ automated tests (JUnit, Testcontainers, Vitest), Docker Compose with 7 services, Prometheus and Grafana monitoring, and GitHub Actions CI.</p>
+        </div>
+      </div>
+
+      <div class="flagship-features">
+        <h5>Key Features</h5>
+        <ul class="feature-list feature-list-grid">
+          <li>12 configurable detection rules based on user behaviour</li>
+          <li>CSV, Excel and PDF ingestion with validation and duplicate detection</li>
+          <li>Itemised risk score for every incident</li>
+          <li>Evidence-based incident assistant</li>
+          <li>PDF, Excel and CSV reports</li>
+          <li>Simulation only: all events are synthetic</li>
+        </ul>
+      </div>
+
+      <div class="flagship-arch">
+        <h5>Architecture</h5>
+        <div class="arch-diagram" aria-label="Event pipeline">
+          <div class="arch-node">Simulator + CSV/Excel/PDF uploads</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Kafka stage 1: store and detect</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Kafka stage 2: correlate and risk-score</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Kafka stage 3: audit and notify</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Server-Sent Events → React dashboard</div>
+          <div class="arch-branch">⇢ PostgreSQL stores records; Redis handles rate limits</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- FLAGSHIP 02 -->
+    <article class="flagship" id="proj-smartdine">
+      <div class="flagship-head">
+        <div>
+          <span class="flagship-tag">FLAGSHIP 02</span>
+          <h3>SmartDine Pro</h3>
+          <p class="flagship-sub">Multi-Role Restaurant Operations &amp; Billing Platform</p>
+        </div>
+        <div class="flagship-links">
+          <a href="https://github.com/SakshiGaneshkar/SmartDine-Pro" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">View Source ↗</a>
+        </div>
+      </div>
+
+      <div class="flagship-stack">
+        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Socket.IO</span><span>JWT</span>
+      </div>
+
+      <div class="flagship-body">
+        <div class="flagship-col">
+          <h5>Problem</h5>
+          <p>Restaurants need coordinated, real-time operations across very different roles — a waiter taking an order shouldn't touch billing, and kitchen staff shouldn't manage staff shifts. Most simple systems don't separate these concerns properly.</p>
+          <h5>Approach</h5>
+          <p>Built a 5-role platform (Admin, Manager, Waiter, Kitchen, Cashier) with table management, live order flow, and shift-based staff access control, so each role only sees and does what it needs to.</p>
+        </div>
+        <div class="flagship-col">
+          <h5>Authentication &amp; Authorization</h5>
+          <p>A secure REST API with JWT authentication, role-based authorization, and single-active-session enforcement — preventing the same account from being logged in on two devices at once.</p>
+          <h5>Real-Time Layer</h5>
+          <p>Socket.IO powers live kitchen and waiter order updates, so status changes reflect instantly across every connected role.</p>
+        </div>
+      </div>
+
+      <div class="flagship-features">
+        <h5>Key Features</h5>
+        <ul class="feature-list feature-list-grid">
+          <li>GST-itemized PDF billing with split payments</li>
+          <li>Statistical (Z-score) expense-anomaly detection for financial oversight</li>
+          <li>Shift-based staff access control</li>
+          <li>Table management with live order flow</li>
+        </ul>
+      </div>
+
+      <div class="flagship-arch">
+        <h5>Architecture</h5>
+        <div class="arch-diagram" aria-label="System architecture">
+          <div class="arch-node">Frontend (React)</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">REST API</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">JWT Authentication</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Role-Based Authorization</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Business Logic</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">MongoDB</div>
+          <div class="arch-branch">⇢ Socket.IO — real-time order &amp; kitchen updates</div>
+        </div>
+      </div>
+
+      <div class="role-explorer">
+        <h5>Role Explorer — click a role</h5>
+        <div class="role-tabs" id="roleTabs">
+          <button class="role-tab active" data-role="admin">Admin</button>
+          <button class="role-tab" data-role="manager">Manager</button>
+          <button class="role-tab" data-role="waiter">Waiter</button>
+          <button class="role-tab" data-role="kitchen">Kitchen</button>
+          <button class="role-tab" data-role="cashier">Cashier</button>
+        </div>
+        <p class="role-desc" id="roleDesc">Full system oversight — manages staff accounts, shift access, and views financial/anomaly reports across the platform.</p>
+      </div>
+    </article>
+
+    <!-- FLAGSHIP 03 -->
+    <article class="flagship" id="proj-planner">
+      <div class="flagship-head">
+        <div>
+          <span class="flagship-tag">FLAGSHIP 03</span>
+          <h3>Smart Study Planner</h3>
+          <p class="flagship-sub">Full-Stack Productivity &amp; Study-Scheduling App</p>
+        </div>
+        <div class="flagship-links">
+          <a href="https://github.com/SakshiGaneshkar/Smart-Study-Planner" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">View Source ↗</a>
+        </div>
+      </div>
+
+      <div class="flagship-stack">
+        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span><span>Recharts</span>
+      </div>
+
+      <div class="flagship-body">
+        <div class="flagship-col">
+          <h5>Problem</h5>
+          <p>Students juggling multiple deadlines and subjects rarely get a schedule that actually reflects their real availability and priorities — most planners just list tasks, they don't plan.</p>
+          <h5>Approach</h5>
+          <p>Built a rule-based scheduling engine that divides available study hours equally across subjects, staggers deadlines up to the exam date and tags task energy levels from the preferred study time.</p>
+        </div>
+        <div class="flagship-col">
+          <h5>Authentication &amp; Database</h5>
+          <p>A secure Node.js/Express/MongoDB backend with JWT authentication and RESTful APIs spanning task, study-session, and habit-tracking modules.</p>
+          <h5>Analytics</h5>
+          <p>An analytics layer built with Recharts and PDF export, including rule-based burnout and procrastination scoring derived from actual study-session history.</p>
+        </div>
+      </div>
+
+      <div class="flagship-features">
+        <h5>Key Features</h5>
+        <ul class="feature-list feature-list-grid">
+          <li>Task, study-session, and habit-tracking modules</li>
+          <li>Burnout &amp; procrastination scoring from session history</li>
+          <li>PDF export of study plans and analytics</li>
+        </ul>
+      </div>
+
+      <div class="flagship-arch">
+        <h5>Scheduling Logic</h5>
+        <div class="arch-diagram" aria-label="Scheduling logic">
+          <div class="arch-node">Subjects + Available Hours + Exam Date</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Rule-Based Scheduling Engine</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Personalized Study Plan</div>
+          <div class="arch-arrow">↓</div>
+          <div class="arch-node">Analytics (Recharts + PDF Export)</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- MINI PROJECTS -->
+    <div class="mini-section">
+      <h3 class="mini-title">Foundation Builds</h3>
+      <p class="section-sub">Where the practice started — frontend fundamentals and API integration.</p>
+      <div class="mini-grid" id="miniGrid">
+        <a class="mini-card" href="https://github.com/SakshiGaneshkar/weather-application-using-js" target="_blank" rel="noopener">
+          <span class="mini-tag">API Integration</span>
+          <h4>Weather Application</h4>
+          <p>Real-time weather by city or location — temperature, humidity, wind speed, and condition, pulled live from a weather API.</p>
+          <span class="mini-link">View Source ↗</span>
+        </a>
+        <a class="mini-card" href="https://github.com/SakshiGaneshkar/to-do-list-using-js" target="_blank" rel="noopener">
+          <span class="mini-tag">DOM / State</span>
+          <h4>To-Do List</h4>
+          <p>Add, complete, and delete daily tasks — a simple task manager for organizing and tracking day-to-day productivity.</p>
+          <span class="mini-link">View Source ↗</span>
+        </a>
+        <a class="mini-card" href="https://github.com/SakshiGaneshkar/stopwatch-using-js" target="_blank" rel="noopener">
+          <span class="mini-tag">Timing Logic</span>
+          <h4>Stopwatch</h4>
+          <p>Tracks minutes, seconds, and milliseconds with start and lap controls — multiple laps recorded with clear visual separation.</p>
+          <span class="mini-link">View Source ↗</span>
+        </a>
+        <a class="mini-card" href="https://github.com/SakshiGaneshkar/reverse-timer-using-js" target="_blank" rel="noopener">
+          <span class="mini-tag">Timing Logic</span>
+          <h4>Reverse Timer</h4>
+          <p>A countdown timer built to practice time-based logic and interval handling in vanilla JavaScript.</p>
+          <span class="mini-link">View Source ↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="next-note">
+      <span class="next-dot"></span>
+      <div>
+        <p>Open to Software Engineer and Full-Stack Developer opportunities, and eager to learn new technologies.</p>
+        <div class="focus-flow">
+          <span>Secure REST APIs</span>
+          <span>Event-driven systems</span>
+          <span>Automated testing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 05 JOURNEY (incl. Experience + Education) ===================== -->
+<section class="section" id="journey">
+  <div class="wrap">
+    <p class="section-eyebrow"><span class="nav-num">05</span>JOURNEY</p>
+    <h2 class="section-title">Timeline.</h2>
+
+    <ol class="timeline" id="timeline">
+      <li class="tl-item">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">2021</span>
+          <h4>SSC — Sevasadan Girls High School, Solapur</h4>
+          <p>92.20%</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">2023</span>
+          <h4>HSC — Laxmibai Bhaurav Patil Mahila Mahavidyalaya, Solapur</h4>
+          <p>76.30%</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">Expected 2027</span>
+          <h4>B.Tech, Electronics &amp; Telecommunication Engineering</h4>
+          <p>Shree Siddheshwar Women's College of Engineering, Solapur — Current CGPA: 8.16</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">Sep 2025</span>
+          <h4>Code-A-Thon 2025</h4>
+          <p>Participant in the coding competition at Nagesh Karajagi Orchid College, Solapur.</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">Mar 2026</span>
+          <h4>Hackathon &amp; Technical Symposium</h4>
+          <p>Team Leader at SheInspires 2.0 AI Hackathon, and participant in Web Crafter at Technokrest 2K26.</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">Apr 2026</span>
+          <h4>Runner-up, EcoCraft Carnival (GenAI)</h4>
+          <p>Recognized for AI innovation.</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">2026</span>
+          <h4>Full-Stack Projects &amp; Certifications</h4>
+          <p>Built SentinelCore, SmartDine Pro and Smart Study Planner, with Full Stack Java, cloud and computer networks certifications.</p>
+        </div>
+      </li>
+      <li class="tl-item tl-active">
+        <div class="tl-marker"></div>
+        <div class="tl-content">
+          <span class="tl-date">Now</span>
+          <h4>Open to Software Engineering Roles</h4>
+          <p>Seeking a Software Engineer / Full-Stack Developer role.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 06 CREDENTIALS (Achievements + Certificates + Activities) ===================== -->
+<section class="section" id="credentials">
+  <div class="wrap">
+    <p class="section-eyebrow"><span class="nav-num">06</span>CREDENTIALS</p>
+    <h2 class="section-title">Achievements &amp; certifications.</h2>
+
+    <h3 class="sub-heading">Achievements &amp; Activities</h3>
+    <div class="achv-grid">
+      <button class="achv-card" data-cert="etesa">
+        <span class="achv-badge">Runner-up</span>
+        <h4>EcoCraft Carnival (GenAI)</h4>
+        <p>ETESA, SSWCOE Solapur — April 2026. Recognized for AI innovation.</p>
+        <span class="mini-link">View Certificate ↗</span>
+      </button>
+      <button class="achv-card" data-cert="zensar">
+        <span class="achv-badge">Team Leader</span>
+        <h4>SheInspires 2.0 AI Hackathon</h4>
+        <p>Zensar Learning Academy, with RPG Foundation — March 2026.</p>
+        <span class="mini-link">View Certificate ↗</span>
+      </button>
+      <button class="achv-card" data-cert="technokrest">
+        <span class="achv-badge">Participant</span>
+        <h4>Web Crafter — Technokrest 2K26</h4>
+        <p>National Level Technical Symposium, BIGCE Solapur — March 2026.</p>
+        <span class="mini-link">View Certificate ↗</span>
+      </button>
+      <div class="achv-card" style="cursor:default">
+        <span class="achv-badge">Participant</span>
+        <h4>Code-A-Thon 2025</h4>
+        <p>Coding competition, Nagesh Karajagi Orchid College — September 2025.</p>
+      </div>
+    </div>
+
+
+    <h3 class="sub-heading">Certification Vault</h3>
+    <p class="section-sub">Click any certificate to view it in full.</p>
+    <div class="cert-grid" id="certGrid">
+      <button class="cert-card" data-cert="java">
+        <img src="assets/certs/full-stack-java.jpg" alt="Full Stack Java Training certificate" loading="lazy" />
+        <div class="cert-info">
+          <h4>Full Stack Java Training</h4>
+          <p>Digital Academy — 2026</p>
+        </div>
+      </button>
+      <button class="cert-card" data-cert="aws">
+        <img src="assets/certs/aws-academy-cloud-foundations.jpg" alt="AWS Academy Cloud Foundations certificate" loading="lazy" />
+        <div class="cert-info">
+          <h4>AWS Academy Cloud Foundations</h4>
+          <p>AWS Academy — March 2026</p>
+        </div>
+      </button>
+      <button class="cert-card" data-cert="oracle">
+        <img src="assets/certs/oracle-cloud-infrastructure.jpg" alt="Oracle Cloud Infrastructure Foundations I certificate" loading="lazy" />
+        <div class="cert-info">
+          <h4>Oracle Cloud Infrastructure Foundations I</h4>
+          <p>Oracle Academy — May 2026</p>
+        </div>
+      </button>
+      <button class="cert-card" data-cert="networks">
+        <img src="assets/certs/nptel-computer-networks.jpg" alt="NPTEL — Computer Networks (Elite) certificate" loading="lazy" />
+        <div class="cert-info">
+          <h4>NPTEL — Computer Networks (Elite)</h4>
+          <p>IIT Indore — Jul – Oct 2026</p>
+        </div>
+      </button>
+      <button class="cert-card" data-cert="nptel">
+        <img src="assets/certs/nptel-soft-skill-development.jpg" alt="NPTEL — Soft Skills Development (Elite) certificate" loading="lazy" />
+        <div class="cert-info">
+          <h4>NPTEL — Soft Skills Development (Elite)</h4>
+          <p>IIT Kharagpur — Jul – Sep 2024</p>
+        </div>
+      </button>
+      <button class="cert-card" data-cert="mahindra">
+        <img src="assets/certs/mahindra-employability-skill-training.jpg" alt="Employability Skill Training certificate" loading="lazy" />
+        <div class="cert-info">
+          <h4>Employability Skill Training</h4>
+          <p>Mahindra Pride Classroom — Aug 2026</p>
+        </div>
+      </button>
+      <button class="cert-card" data-cert="infosys">
+        <img src="assets/certs/infosys-time-management.jpg" alt="Effective Time Management certificate" loading="lazy" />
+        <div class="cert-info">
+          <h4>Effective Time Management</h4>
+          <p>Infosys Springboard — May 2025</p>
+        </div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 07 CONNECT ===================== -->
+<section class="section" id="connect">
+  <div class="wrap connect-wrap">
+    <p class="section-eyebrow"><span class="nav-num">07</span>CONNECT</p>
+    <h2 class="section-title">Let's talk.</h2>
+    <p class="section-sub">Open to internship and software engineering opportunities.</p>
+
+    <div class="connect-grid">
+      <a class="connect-card" href="https://github.com/SakshiGaneshkar" target="_blank" rel="noopener">
+        <span class="connect-label">GitHub</span>
+        <span class="connect-value">github.com/SakshiGaneshkar ↗</span>
+      </a>
+      <a class="connect-card" href="https://www.linkedin.com/in/sakshi-ganeshkar-267024301" target="_blank" rel="noopener">
+        <span class="connect-label">LinkedIn</span>
+        <span class="connect-value">sakshi-ganeshkar-267024301 ↗</span>
+      </a>
+      <button class="connect-card" id="copyEmailConnect" data-email="sakshiganeshkar21@gmail.com">
+        <span class="connect-label">Email</span>
+        <span class="connect-value" id="emailValue">sakshiganeshkar21@gmail.com</span>
+      </button>
+      <a class="connect-card" href="assets/resume/Sakshi_Ganeshkar_Resume.pdf?v=3" download>
+        <span class="connect-label">Resume</span>
+        <span class="connect-value">Download PDF ↓</span>
+      </a>
+    </div>
+
+    <a href="mailto:sakshiganeshkar21@gmail.com?subject=Opportunity%20-%20Portfolio" class="btn btn-primary btn-large">Email Me</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <p>© 2026 Sakshi Ganeshkar. Built from real projects, not templates.</p>
+    <div class="footer-links">
+      <a href="https://github.com/SakshiGaneshkar" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/sakshi-ganeshkar-267024301" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="assets/resume/Sakshi_Ganeshkar_Resume.pdf?v=3" download>Resume</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== CERTIFICATE LIGHTBOX ===================== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer" hidden>
+  <div class="lightbox-backdrop" data-close></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close certificate viewer">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+</div>
+
+<!-- ===================== COMMAND PALETTE ===================== -->
+<div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+  <div class="cmdk-backdrop" data-close></div>
+  <div class="cmdk-panel">
+    <input type="text" id="cmdkInput" placeholder="Search Sakshi... projects, skills, credentials" autocomplete="off" />
+    <ul class="cmdk-list" id="cmdkList"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
